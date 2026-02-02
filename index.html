@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>for the love of my life</title>
+    <style>
+        :root {
+            --dark-green: #0a2e29;
+            --maroon-red: #800000;
+            --deep-cyan: #008b8b;
+            --off-white: #f8f9fa;
+        }
+
+        body {
+            background-color: var(--dark-green);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background: var(--off-white);
+            padding: 2.5rem 1.5rem;
+            border-radius: 20px;
+            border-top: 8px solid var(--maroon-red);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            max-width: 450px;
+            width: 85%;
+            margin: 20px;
+        }
+
+        h1 { font-size: 1.6rem; margin-bottom: 1rem; color: var(--maroon-red); text-transform: lowercase; }
+        p { font-size: 1.1rem; line-height: 1.6; color: #333; text-align: left; margin-bottom: 15px; }
+        
+        .timer-display { 
+            font-size: 2.5rem; 
+            font-weight: bold; 
+            margin: 20px 0; 
+            color: var(--deep-cyan); 
+        }
+        
+        .page { display: none; animation: fadeIn 0.5s ease-in; }
+        .page.active { display: block; }
+
+        .btn-group { display: flex; gap: 10px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
+
+        .btn {
+            background-color: var(--deep-cyan);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn.secondary { background-color: #555; }
+        .btn:active { transform: scale(0.95); }
+
+        .heart { font-size: 3rem; margin: 15px 0; color: var(--maroon-red); }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- TIMER SECTION -->
+    <div id="timer-section" class="page active">
+        <h1 style="color: var(--maroon-red)">something is coming...</h1>
+        <div id="countdown" class="timer-display">00:00:00</div>
+        <div class="heart">💗</div>
+        <p style="text-align:center">i can't wait to celebrate 5 months with you.</p>
+    </div>
+
+    <!-- MESSAGE PAGES -->
+    <div id="content-section" style="display: none;">
+        
+        <!-- PAGE 1 -->
+        <div class="page" id="page1">
+            <h1>happy 5 months! 🌹</h1>
+            <p>i really wanted to make something special for you(cause i wanted to make sum for you to interact w mwah). BEFORE WE START IYW SHOW THIS TO MUM TOO PLEASE GO AHEAD MWAH.</p>  
+            <p>these last five months have been the best of my life and went by soo quickly, like did'nt i just meet you few days back.</p>
+            <p>you mean everything and way more than you think to me, and im so happy to call you mine. like lit im soo fricking proud to have you in my life like "YAY THAT'S MY WIFE SHE'S GONNA ALWAYS BE THERE". i love you soo much baby, believe it or not im really really glad to have you, and im grateful that you exist.</p>
+            <div class="btn-group">
+                <button class="btn" onclick="showPage('page2')">continue reading... 💌</button>
+            </div>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="page" id="page2">
+            <h1>through thick & thin 🌲 (ALLITERATION OMG)</h1>
+            <p>whether we're laughing until our stomachs hurt or just chilling together, i wouldn't trade our time for anything else or anyone else. i love you soo much, i still remember meeting you in the car meet for the first time. and i was like "OMFG, she's pretty. no fk, she's gorgeous. no FK, SHE'S HELLA GORGEOUS ACT COOL". ahem yea this was my mind. and still till this date im really shy to even look into your eyes like omg how can you even fall in love w me??? i love you baby, my ancestors are fs really proud of me (jealous) for pulling such a gorgeous woman.</p>
+            <p> OMG I CANT STOP TALKING ABOUT OUR MEET UPS CAUSE EVERYTIME'S A DIFFERENT KIND OF SPECIAL YKWIM, like remember travis??? OMG THE FIRST TIME WE HELD HANDS, THEY WERE SOO SOO SMOL LIKE AWWW (i felt safe in the crowd). we hugged for the first time, like omfg i cant believe it we went to a fricking concert TOGETHER LIKE OMG. we sang together, vibed together, WHAT NOT. WE EVEN HAVE 100 fricking % on SPOTIFY BLEND TOGETHER. you dont believe me, look at it yourself...<a href="https://youtu.be/dQw4w9WgXcQ?si=5YQUt663YKthHQj2" target="_blank" style="color: var --deep-red; text-decoration: underline; font-weight: bold;">TOUCH ME.</a>
+            <p>you're my favorite person to talk to, my best friend, my hg, my homie, my gang, my whole heart, my everything. i love you my sweetpea.</p>
+            <div class="btn-group">
+                <button class="btn secondary" onclick="showPage('page1')">go back</button>
+                <button class="btn" onclick="showPage('page3')">one last thing... ✨</button>
+            </div>
+        </div>
+
+        <!-- PAGE 3 -->
+        <div class="page" id="page3">
+            <h1>forever to go 💍 (HEHE MADE IT SOUND LIKE A WEDDING)</h1>
+            <p>thank you for being you, thank you for making me the happiest man, thank you for making me work onmyself, thank you for changing your ways for the best of us and lastly thank you soo soo much for everything baby. happy anniversary, lovey. i just love how we created a word out of pure love "lovey". i say it soo many times in our conversation that i actually said it to luna once. (for mum, she's a female cat about i forgot how many months old ahem Shreya must remember ahem) I REALLY WANNA GO TO MORE CONCERTS AND PLACES WITH YOU, IM THE HAPPIESNT WITH YOU BABY. we still have our life's ahead and i really wanna spend every second of it with you and you only. i love you soo much mwah. thank you baby for treating me the best and being a different and gorgeous woman in this generation (SORRY MUM BUT HEY YOU MADE HER GORGEOUS SO THANKS TO YOU). thank you soo much baby for being the most understanding and the most caring (and MOST FUNNY)wife i could've asked for (WE USE WIFE INSTEAD OF GIRLFRIEND). YOU'LL SEE THE RING SOON. I LOVE YOU SOO MUCH BABY.</p>
+            <div class="heart">👩‍❤️‍👨</div>
+            <p style="text-align:center; font-style: italic; color: var(--maroon-red);">i love you more than words can say, and even more than any huge or massive existence.</p>
+            <div class="btn-group">
+                <button class="btn secondary" onclick="showPage('page2')">go back</button>
+                <button class="btn" onclick="showPage('next-month')">next milestone? ⏳</button>
+            </div>
+        </div>
+
+        <!-- NEXT MONTH TIMER PAGE -->
+        <div class="page" id="next-month">
+            <h1>counting to 6 months...</h1>
+            <div id="march-countdown" class="timer-display">00:00:00</div>
+            <p style="text-align:center">CAN'T WAIT FOR THE NEXT 3rd WITH YOU YAYYYAYY! 💗</p>
+            <p style="text-align:center"> btw that sandclock was you ahem I LOVE YOU MWAHH(MUM IT'S OUR INSIDE FLIRT)
+            <div class="btn-group">
+                <button class="btn secondary" onclick="showPage('page3')">back to message</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // TARGET DATES
+    const anniversaryDate = new Date("Feb 3, 2026 00:00:00").getTime();
+    const marchDate = new Date("Mar 3, 2026 00:00:00").getTime();
+
+    function updateTimers() {
+        const now = new Date().getTime();
+        
+        // Timer Logic
+        const dist1 = anniversaryDate - now;
+        if (dist1 < 0) {
+            // If countdown is finished, show content if we are still on timer screen
+            if(document.getElementById("timer-section").style.display !== "none") {
+                document.getElementById("timer-section").style.display = "none";
+                document.getElementById("content-section").style.display = "block";
+                document.getElementById("page1").style.display = "block";
+                document.getElementById("page1").classList.add('active');
+            }
+        } else {
+            document.getElementById("countdown").innerHTML = formatTime(dist1);
+        }
+
+        const dist2 = marchDate - now;
+        document.getElementById("march-countdown").innerHTML = formatTime(dist2);
+    }
+
+    function formatTime(ms) {
+        const hours = Math.floor((ms % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((ms % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((ms % (1000 * 60)) / 1000);
+        return (hours < 10 ? "0"+hours : hours) + ":" + (minutes < 10 ? "0"+minutes : minutes) + ":" + (seconds < 10 ? "0"+seconds : seconds);
+    }
+
+    function showPage(pageId) {
+        document.querySelectorAll('.page').forEach(p => {
+            p.style.display = 'none';
+            p.classList.remove('active');
+        });
+        document.getElementById('content-section').style.display = "block";
+        const next = document.getElementById(pageId);
+        next.style.display = 'block';
+        next.classList.add('active');
+        window.scrollTo(0,0);
+    }
+
+    setInterval(updateTimers, 1000);
+    updateTimers();
+</script>
+
+</body>
+</html>
